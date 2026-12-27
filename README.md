@@ -114,6 +114,13 @@ Este control ayuda a detectar cambios no autorizados en archivos sensibles o de 
 TimeoutStartSec=600
 ```
 
+## Uso de IA
+
+Me ayudé con IA (Claude) para aprender y avanzar en este proyecto:
+
+- **Con ayuda de la IA:** la guía paso a paso, las explicaciones, el diagnóstico del servicio y el borrador de este README.
+- **Lo que hice yo:** montar las máquinas virtuales, escribir el bloque de respuesta automática, simular los ataques, hacer las pruebas y revisar las alertas en el panel.
+
 ## Qué aprendí
 
 - Diferenciar un evento aislado de un patrón correlacionado.
